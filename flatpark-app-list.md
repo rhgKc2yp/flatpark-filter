@@ -16,7 +16,7 @@ See the [README](README.md#criteria) for inclusion criteria. This list covers th
 | 2 | [Ollama (CUDA)](https://flatpark.org/apps/com.ollama.Ollama/) **⚠ Optional access** | [192,026](https://github.com/ollama/ollama) | [Antigravity](https://flatpark.org/apps/com.google.Antigravity/) **⚠ Default access** **⚠ Optional reduced isolation** | [Jmol](https://flatpark.org/apps/net.sourceforge.jmol.Jmol/) ([source](https://sourceforge.net/p/jmol/code/)) |
 | 3 | [CC Switch](https://flatpark.org/apps/com.ccswitch.desktop/) **⚠ Default access** | [165,476](https://github.com/farion1231/cc-switch) | [Antigravity IDE](https://flatpark.org/apps/com.google.AntigravityIDE/) **⚠ Default access** **⚠ Optional reduced isolation** | [OpenDSS](https://flatpark.org/apps/com.epri.OpenDSS/) **⚠ Reduced isolation** ([source](https://sourceforge.net/p/electricdss/code/HEAD/tree/trunk/)) |
 | 4 | [scrcpy](https://flatpark.org/apps/com.genymobile.scrcpy/) **⚠ Default access** | [159,792](https://github.com/Genymobile/scrcpy) | [Beeper](https://flatpark.org/apps/com.automattic.Beeper/) **⚠ Default access** **⚠ Optional access** | [ProjectLibre](https://flatpark.org/apps/com.projectlibre.ProjectLibre/) ([source](https://sourceforge.net/p/projectlibre/code/)) |
-| 5 | [Comfy Desktop](https://flatpark.org/apps/org.comfy.ComfyDesktop/) **⚠ Optional access** | [154,082](https://github.com/Comfy-Org/ComfyUI) | [ChatGPT](https://flatpark.org/apps/com.openai.ChatGPT/) **⚠ Default access** |  |
+| 5 | [Comfy Desktop](https://flatpark.org/apps/org.comfy.ComfyDesktop/) **⚠ Optional access** | [154,082](https://github.com/Comfy-Org/ComfyUI) | [ChatGPT](https://flatpark.org/apps/com.openai.ChatGPT/) **⚠ Default access** **⚠ Optional access** |  |
 | 6 | [llama.cpp (CPU)](https://flatpark.org/apps/io.github.ggml_org.LlamaCpp.CPU/) | [141,403](https://github.com/ggml-org/llama.cpp) | [Claude](https://flatpark.org/apps/com.anthropic.ClaudeDesktop/) **⚠ Default access** **⚠ Optional reduced isolation** |  |
 | 7 | [llama.cpp (CUDA 13)](https://flatpark.org/apps/io.github.ggml_org.LlamaCpp.CUDA13/) **⚠ Optional access** | [141,403](https://github.com/ggml-org/llama.cpp) | [Cursor](https://flatpark.org/apps/co.anysphere.cursor/) **⚠ Reduced isolation** |  |
 | 8 | [llama.cpp (Intel)](https://flatpark.org/apps/io.github.ggml_org.LlamaCpp.OPENVINO/) | [141,403](https://github.com/ggml-org/llama.cpp) | [DaVinci Resolve](https://flatpark.org/apps/com.blackmagic.Resolve/) **⚠ Default access** |  |
@@ -37,7 +37,7 @@ See the [README](README.md#criteria) for inclusion criteria. This list covers th
 | 23 | [Folo](https://flatpark.org/apps/is.folo.Folo/) | [39,598](https://github.com/RSSNext/Folo) | [Saturn PCB Toolkit](https://flatpark.org/apps/com.saturnpcb.PCBToolkit/) **⚠ Reduced isolation** |  |
 | 24 | [mise](https://flatpark.org/apps/org.flatpark.Mise/) | [37,646](https://github.com/jdx/mise) | [SunVox](https://flatpark.org/apps/ru.warmplace.SunVox/) **⚠ Optional access** |  |
 | 25 | [Krokiet](https://flatpark.org/apps/io.github.qarmin.krokiet/) **⚠ Default access** | [36,916](https://github.com/qarmin/czkawka) | [TDX](https://flatpark.org/apps/cn.com.tdx/) **⚠ Reduced isolation** |  |
-| 26 | [Pear Desktop](https://flatpark.org/apps/io.github.pear_devs.pear_desktop/) | [34,320](https://github.com/pear-devs/pear-desktop) | [THS Hevo](https://flatpark.org/apps/cn.com._10jqka.Hevo/) **⚠ Reduced isolation** |  |
+| 26 | [Pear Desktop](https://flatpark.org/apps/io.github.pear_devs.pear_desktop/) **⚠ Optional access** | [34,320](https://github.com/pear-devs/pear-desktop) | [THS Hevo](https://flatpark.org/apps/cn.com._10jqka.Hevo/) **⚠ Reduced isolation** |  |
 | 27 | [Invoke Community Edition](https://flatpark.org/apps/com.invoke.invoke-community-edition/) **⚠ Default access** | [29,539](https://github.com/invoke-ai/InvokeAI) | [UpNote](https://flatpark.org/apps/com.getupnote.UpNote/) **⚠ Default access** |  |
 | 28 | [ILSpy](https://flatpark.org/apps/io.github.icsharpcode.ILSpy/) **⚠ Default access** | [27,447](https://github.com/icsharpcode/ILSpy) | [WeCom](https://flatpark.org/apps/com.tencent.WeCom/) **⚠ Reduced isolation** |  |
 | 29 | [NextAI Translator](https://flatpark.org/apps/xyz.yetone.apps.openai-translator/) | [25,151](https://github.com/nextai-translator/nextai-translator) | [WPS Office CN](https://flatpark.org/apps/cn.wps.linux/) **⚠ Optional access** |  |
@@ -49,7 +49,7 @@ See the [README](README.md#criteria) for inclusion criteria. This list covers th
 | 35 | [Yaak](https://flatpark.org/apps/app.yaak.Yaak/) | [19,718](https://github.com/mountain-loop/yaak) |  |  |
 | 36 | [MuJoCo](https://flatpark.org/apps/io.github.google_deepmind.MuJoCo/) | [19,480](https://github.com/google-deepmind/mujoco) |  |  |
 | 37 | [ImageMagick](https://flatpark.org/apps/org.imagemagick.ImageMagick/) **⚠ Default access** **⚠ Optional access** | [18,194](https://github.com/ImageMagick/ImageMagick) |  |  |
-| 38 | [Hydra Launcher](https://flatpark.org/apps/gg.hydralauncher.Hydra/) **⚠ Reduced isolation** | [18,189](https://github.com/hydralauncher/hydra) |  |  |
+| 38 | [Hydra Launcher](https://flatpark.org/apps/gg.hydralauncher.Hydra/) **⚠ Reduced isolation** **⚠ Optional access** | [18,189](https://github.com/hydralauncher/hydra) |  |  |
 | 39 | [Metrolist](https://flatpark.org/apps/com.metrolist.desktop/) **⚠ Default access** | [16,964](https://github.com/MetrolistGroup/Metrolist) |  |  |
 | 40 | [ImageGlass](https://flatpark.org/apps/io.github.d2phap.imageglass/) | [15,551](https://github.com/d2phap/ImageGlass) |  |  |
 | 41 | [Subtitle Edit](https://flatpark.org/apps/dk.nikse.subtitleedit/) **⚠ Default access** | [15,532](https://github.com/SubtitleEdit/subtitleedit) |  |  |
@@ -131,14 +131,14 @@ These flags distinguish shipped permissions from optional overrides. A host-comm
 ### [Antigravity](https://flatpark.org/apps/com.google.Antigravity/)
 
 - **⚠ Default:** broad/sensitive filesystem access; sensitive host service or debug access.
-- **⚠ Optional:** host commands.
+- **⚠ Optional:** broad/sensitive filesystem access; host commands.
 - `--filesystem=home`: The agents read and write the projects you point them at, wherever they are, and Antigravity keeps its own state in ~/.gemini. Read-write access to your whole home folder, SSH keys and shell startup files included.
 - `--talk-name=org.freedesktop.secrets`: Antigravity is an Electron app: it keeps your Google sign-in in the system keyring (GNOME Keyring and other Secret Service keyrings), using Electron's safeStorage.
 
 ### [Antigravity IDE](https://flatpark.org/apps/com.google.AntigravityIDE/)
 
 - **⚠ Default:** broad/sensitive filesystem access; sensitive host service or debug access.
-- **⚠ Optional:** host commands.
+- **⚠ Optional:** broad/sensitive filesystem access; host commands.
 - `--filesystem=home`: The editor and its agents open and edit your projects wherever they are, and Antigravity IDE keeps its own state in ~/.gemini. Read-write access to your whole home folder, SSH keys and shell startup files included.
 - `--talk-name=org.freedesktop.secrets`: Antigravity IDE is an Electron app: it keeps your Google sign-in in the system keyring (GNOME Keyring and other Secret Service keyrings), using Electron's safeStorage.
 
@@ -208,6 +208,7 @@ These flags distinguish shipped permissions from optional overrides. A host-comm
 ### [ChatGPT](https://flatpark.org/apps/com.openai.ChatGPT/)
 
 - **⚠ Default:** broad/sensitive filesystem access; sensitive host service or debug access.
+- **⚠ Optional:** user-selected folder access.
 - `--filesystem=home`: The ChatGPT app with Codex is an AI agent: a task can touch whatever in your home folder it needs, your projects, documents and the agents' own settings, so it can read and change any file there, SSH keys and shell startup files included.
 - `--talk-name=org.freedesktop.secrets`: ChatGPT keeps the key that encrypts your saved account session in the system keyring (GNOME Keyring and other Secret Service keyrings), through Electron's safeStorage.
 
@@ -329,11 +330,12 @@ These flags distinguish shipped permissions from optional overrides. A host-comm
 
 ### [HeidiSQL](https://flatpark.org/apps/com.heidisql.HeidiSQL/)
 
-- **⚠ Optional:** broad/sensitive filesystem access.
+- **⚠ Optional:** broad/sensitive filesystem access; user-selected folder access.
 
 ### [Hydra Launcher](https://flatpark.org/apps/gg.hydralauncher.Hydra/)
 
 - **⚠ Default:** broad device/bus access; reduced isolation.
+- **⚠ Optional:** user-selected folder access.
 - `--device=all`: Game controllers for Big Picture mode and the games Hydra launches: some are read through /dev/hidraw, which narrower grants don't expose. It also exposes cameras and every other device node.
 - `--allow=multiarch`: Lets Hydra's bundled 7-Zip, a static 32-bit program, extract downloaded games and saves: Flatpak's default system-call filter otherwise kills it. It opens no files or devices.
 
@@ -483,6 +485,10 @@ These flags distinguish shipped permissions from optional overrides. A host-comm
 - `--filesystem=xdg-data/flatpak`: Parkland is a permission editor: it writes the per-app overrides in your Flatpak installation, so it can give any app, itself included, any permission (Flatseal has the same reach). The Disk and About tabs read the apps and runtimes beside them.
 - `--filesystem=~/.var/app:ro`: Read-only, for the Disk tab: how much data each app keeps and what is left behind by apps you removed. Deleting it needs the management mode, which you turn on yourself.
 - `--talk-name=org.freedesktop.impl.portal.PermissionStore`: Displays and changes stored portal permissions for apps, such as camera, location and background access. It can also change other apps' stored permissions.
+
+### [Pear Desktop](https://flatpark.org/apps/io.github.pear_devs.pear_desktop/)
+
+- **⚠ Optional:** user-selected folder access.
 
 ### [PiliPlus](https://flatpark.org/apps/io.github.bggRGjQaUbCoE.PiliPlus/)
 
@@ -639,13 +645,17 @@ Optional overrides, required host setup and known limitations are reproduced fro
 
 ### [Antigravity](https://flatpark.org/apps/com.google.Antigravity/)
 
-- **Optional overrides:** Let the app run commands on the host with your user privileges.
+- **Optional overrides:** Lets the app run commands on the host with your user privileges.
   - `flatpak override --user --talk-name=org.freedesktop.Flatpak com.google.Antigravity`
+- **Optional overrides:** Gives the agents read-only access to the keys and config in ~/.ssh on your system.
+  - `flatpak override --user '--filesystem=~/.ssh:ro' com.google.Antigravity`
 
 ### [Antigravity IDE](https://flatpark.org/apps/com.google.AntigravityIDE/)
 
-- **Optional overrides:** Let the IDE run commands on the host with your user privileges.
+- **Optional overrides:** Lets the IDE run commands on the host with your user privileges.
   - `flatpak override --user --talk-name=org.freedesktop.Flatpak com.google.AntigravityIDE`
+- **Optional overrides:** Gives the IDE read-only access to the keys and config in ~/.ssh on your system.
+  - `flatpak override --user '--filesystem=~/.ssh:ro' com.google.AntigravityIDE`
 
 ### [AnythingLLM](https://flatpark.org/apps/com.useanything.AnythingLLMDesktop/)
 
@@ -692,8 +702,12 @@ Optional overrides, required host setup and known limitations are reproduced fro
 
 ### [ChatGPT](https://flatpark.org/apps/com.openai.ChatGPT/)
 
-- **Known limitations:** Git credential helpers installed on the host are unavailable inside the sandbox.
+- **Known limitations:** Git credential helpers installed on the host (such as gh or libsecret) are unavailable inside the sandbox, so HTTPS remotes that need one ask for credentials or fail. Your ~/.gitconfig and SSH agent are used.
+- **Known limitations:** OpenAI's Linux preview does not include Computer Use.
 - **Known limitations:** Codex shell commands and managed browser control fail, because Flatpak blocks the nested bubblewrap sandbox Codex uses.
+- **Optional overrides:** Replaces read-write access to your whole home folder with ~/.codex and the folders you choose, so Codex can work only there.
+  - `flatpak override --user --nofilesystem=home '--filesystem=~/.codex:create' --filesystem=/path/to/folder com.openai.ChatGPT`
+  - Replace `/path/to/folder` with your chosen folder; repeat the flag for additional folders.
 - **Known bug:** [FlatPark #2199](https://github.com/flatpark/flatpark/issues/2199)
 
 ### [Claude](https://flatpark.org/apps/com.anthropic.ClaudeDesktop/)
@@ -718,12 +732,12 @@ Optional overrides, required host setup and known limitations are reproduced fro
 
 ### [DaVinci Resolve](https://flatpark.org/apps/com.blackmagic.Resolve/)
 
-- **Optional overrides:** Blackmagic USB control panels and licence keys.
+- **Optional overrides:** Gives Resolve access to Blackmagic USB control panels and licence keys.
   - `flatpak override --user --device=usb com.blackmagic.Resolve`
 
 ### [DaVinci Resolve Studio](https://flatpark.org/apps/com.blackmagic.ResolveStudio/)
 
-- **Optional overrides:** Blackmagic USB control panels and licence dongles.
+- **Optional overrides:** Gives Resolve access to Blackmagic USB control panels and licence dongles.
   - `flatpak override --user --device=usb com.blackmagic.ResolveStudio`
 
 ### [DeaDBeeF](https://flatpark.org/apps/io.sourceforge.deadbeef/)
@@ -797,12 +811,18 @@ Optional overrides, required host setup and known limitations are reproduced fro
 
 ### [HeidiSQL](https://flatpark.org/apps/com.heidisql.HeidiSQL/)
 
+- **Optional overrides:** Keep a local SQLite database or .sql script reachable across restarts, without picking it in the file-chooser dialog each time.
+  - `flatpak override --user --filesystem=/path/to/folder com.heidisql.HeidiSQL`
+  - Replace `/path/to/folder` with your chosen folder; repeat the flag for additional folders.
 - **Optional overrides:** Reuse your existing host SSH keys for the SSH-tunnel feature.
   - `flatpak override --user '--filesystem=~/.ssh:ro' com.heidisql.HeidiSQL`
 
 ### [Hydra Launcher](https://flatpark.org/apps/gg.hydralauncher.Hydra/)
 
 - **Known limitations:** Launching emulators that are installed as Flatpaks is unavailable.
+- **Optional overrides:** Hydra downloads and installs to your Downloads folder by default. This gives it the game folders you choose.
+  - `flatpak override --user --filesystem=/path/to/folder gg.hydralauncher.Hydra`
+  - Replace `/path/to/folder` with your chosen folder; repeat the flag for additional folders.
 - **Optional overrides:** Use the Proton versions installed by Steam.
   - `flatpak override --user '--filesystem=~/.steam:ro' '--filesystem=~/.local/share/Steam:ro' gg.hydralauncher.Hydra`
 
@@ -867,7 +887,7 @@ Optional overrides, required host setup and known limitations are reproduced fro
 
 ### [Ladybird](https://flatpark.org/apps/org.ladybird.Ladybird/)
 
-- **Optional overrides:** Gamepads in web pages.
+- **Optional overrides:** Lets web pages use gamepads, by giving the browser access to input devices.
   - `flatpak override --user --device=input org.ladybird.Ladybird`
 
 ### [llama.cpp (CPU)](https://flatpark.org/apps/io.github.ggml_org.LlamaCpp.CPU/)
@@ -898,6 +918,11 @@ Optional overrides, required host setup and known limitations are reproduced fro
 - **Known limitations:** The in-app Launch at startup switch is unavailable. Use your desktop’s autostart settings instead.
 - **Optional overrides:** Sync files on removable drives mounted under /run/media.
   - `flatpak override --user --filesystem=/run/media nz.mega.MEGAsync`
+
+### [Metrolist](https://flatpark.org/apps/com.metrolist.desktop/)
+
+- **Optional overrides:** Metrolist detects the screen scale with desktop tools such as hyprctl or gsettings, which can't see your desktop's settings from inside the sandbox, so on a HiDPI screen the interface is too small or too large. This sets METROLIST_FORCE_SCALE=2; change the number for another scale.
+  - `flatpak override --user --env=METROLIST_FORCE_SCALE=2 com.metrolist.desktop`
 
 ### [mistral.rs (CPU)](https://flatpark.org/apps/io.github.EricLBuehler.MistralRs.CPU/)
 
@@ -956,8 +981,11 @@ Optional overrides, required host setup and known limitations are reproduced fro
 
 ### [Pear Desktop](https://flatpark.org/apps/io.github.pear_devs.pear_desktop/)
 
-- **Optional overrides:** Enable Discord Rich Presence with host-installed Discord.
+- **Optional overrides:** The Discord rich presence plugin needs Discord's local socket: lets it reach a Discord installed on your system.
   - `flatpak override --user --filesystem=xdg-run/discord-ipc-0 io.github.pear_devs.pear_desktop`
+- **Optional overrides:** Lets the downloader plugin write to the folders you choose, instead of only your Music directory.
+  - `flatpak override --user --filesystem=/path/to/folder io.github.pear_devs.pear_desktop`
+  - Replace `/path/to/folder` with your chosen folder; repeat the flag for additional folders.
 
 ### [PiliPlus](https://flatpark.org/apps/io.github.bggRGjQaUbCoE.PiliPlus/)
 
@@ -1007,16 +1035,17 @@ Optional overrides, required host setup and known limitations are reproduced fro
 
 ### [Stirling PDF](https://flatpark.org/apps/com.stirlingpdf.StirlingPDF/)
 
-- **Known limitations:** OCR is English-only. Tools that depend on LibreOffice, WeasyPrint, Calibre, pdftohtml or unrar are unavailable, including Office conversion and PDF creation from URLs.
+- **Known limitations:** OCR is English-only. Tools that depend on LibreOffice, WeasyPrint, Calibre, pdftohtml or unrar stay in the tool list but are greyed out: extracting scanned images, the conversions to and from Office documents, converting to HTML, Markdown, RTF, XML, PDF/A, PDF/UA, EPUB or CBR, building a PDF from a URL, an HTML page or an .eml message, the accessibility report and automatic form detection. Everything else, compression and cropping included, runs in the engine itself.
+- **Known limitations:** The in-app updater cannot replace a packaged build, so new upstream releases arrive as Flatpak updates instead.
 - **Known limitations:** With default permissions, the local HTTP API is reachable only from inside the sandbox.
-- **Optional overrides:** Sign in to a Stirling PDF account or connect to a self-hosted server. Allow credentials to be stored in the keyring.
+- **Optional overrides:** Sign in to a Stirling PDF account, or point the app at a Stirling PDF server you host yourself instead of the bundled local engine. Grants network access and lets the app store the login token in your keyring.
   - `flatpak override --user --share=network --talk-name=org.freedesktop.secrets com.stirlingpdf.StirlingPDF`
-- **Optional overrides:** Disable WebKit GPU rendering if the window stays blank or black.
+- **Optional overrides:** If the window stays blank or black on your GPU, turn off WebKit's GPU renderer.
   - `flatpak override --user --env=WEBKIT_DISABLE_DMABUF_RENDERER=1 com.stirlingpdf.StirlingPDF`
 
 ### [Stoat](https://flatpark.org/apps/chat.stoat.StoatDesktop/)
 
-- **Optional overrides:** Share application audio with its window. Direct PipeWire access also exposes cameras and other media streams.
+- **Optional overrides:** Share an application's audio along with its window. Direct PipeWire access also lets the app open any camera and any other app's video stream, including other apps' screen shares.
   - `flatpak override --user --filesystem=xdg-run/pipewire-0 chat.stoat.StoatDesktop`
 
 ### [SunVox](https://flatpark.org/apps/ru.warmplace.SunVox/)
@@ -1201,26 +1230,15 @@ Updates are delivered by Flatpak; use `flatpak update` rather than the in-app up
 
 Antigravity is Google's desktop command center for running several local AI coding agents in parallel: you start agents on a project, watch their progress side by side, and review what they did. The agents read and write the project files you point them at.
 
-This is a community package of Antigravity, maintained independently and unaffiliated with Google. It repackages Google's official Linux tarball unmodified.
-
-This package uses the Freedesktop SDK as its runtime. It includes Git for working with project repositories and tools such as GCC and Make for local builds. These tools run inside the Flatpak sandbox.
-
 This package is the Antigravity desktop app, not the Antigravity IDE. The IDE is a separate upstream product with its own download and its own editor; nothing in this package edits code directly. If an editor is what you are after, get the IDE from Google instead.
 
 A Google account is required for the agent features; the app itself is free to install.
-
-The package grants access to your home directory so agents can work on your projects. Host command execution and access to host SSH keys are opt-in. Enable either with the corresponding `flatpak override` command:
-
-- Host command execution: `flatpak override --user --talk-name=org.freedesktop.Flatpak com.google.Antigravity`
-- Host SSH keys: `flatpak override --user --filesystem=~/.ssh:ro com.google.Antigravity`
 
 Because home access is granted, Antigravity keeps its own state under your real home directory (`~/.gemini`) rather than inside the sandboxed app data directory, so that state is left behind by `flatpak uninstall --delete-data` and has to be removed by hand.
 
 Upstream also ships a migration helper that can download and install the separate Antigravity IDE into `~/.local/share/antigravity-ide`, outside Flatpak's control. It is Google's own code, shipped unmodified here, and only runs for users migrating from an existing `~/.gemini/antigravity` install.
 
-mise comes with the package. From the host, run `flatpak run --command=mise com.google.Antigravity use -g node@24` to install a tool for this app. You can also tell the coding agent in its instructions to install missing tools with `mise use -g <tool>`. Tools stay in this app's own data folder and run inside the sandbox. To switch mise off, run `flatpak override --user --env=FLATPARK_MISE=off com.google.Antigravity` and restart the app; to switch it back on, use `FLATPARK_MISE=on`. See https://flatpark.org/docs/users/mise/ for project setup and more.
-
-To use optional toolchains inside the sandbox, install compatible Freedesktop SDK extensions for branch 26.08 in the same Flatpak installation as this app. For example, run `flatpak run --env=FLATPAK_ENABLE_SDK_EXT=vala com.google.Antigravity` after installing the Vala extension. Use a comma-separated list or `*` for all compatible installed extensions. For desktop launches, set the variable with `flatpak override --user --env=FLATPAK_ENABLE_SDK_EXT=vala com.google.Antigravity`.
+This is a community package of Antigravity, maintained independently and unaffiliated with Google. It repackages Google's official Linux tarball unmodified.
 
 </details>
 
@@ -1231,20 +1249,9 @@ To use optional toolchains inside the sandbox, install compatible Freedesktop SD
 
 Antigravity IDE lets you edit code, navigate project files, and run and manage multiple local AI coding agents in parallel. The app is free to install. A Google account is required to use the agent features.
 
+Antigravity IDE keeps its own state under your real home directory (`~/.gemini`) rather than inside the sandboxed app data directory, so that state is left behind by `flatpak uninstall --delete-data` and has to be removed by hand.
+
 This is a community package of Antigravity IDE, maintained independently and unaffiliated with Google. It repackages Google's official Linux tarball unmodified.
-
-This Flatpak uses the Freedesktop SDK runtime, which provides Git and development tools inside the sandbox for the IDE and its integrated terminal.
-
-Permissions: by default this package grants home directory access, because the agents work on your project files. A few optional capabilities are not granted by default; enable the ones you need with "flatpak override":
-
-- Host command execution: `flatpak override --user --talk-name=org.freedesktop.Flatpak com.google.AntigravityIDE`
-- Host SSH keys: `flatpak override --user --filesystem=~/.ssh:ro com.google.AntigravityIDE`
-
-Because home access is granted, Antigravity IDE keeps its own state under your real home directory (`~/.gemini`) rather than inside the sandboxed app data directory, so that state is left behind by `flatpak uninstall --delete-data` and has to be removed by hand.
-
-mise comes with the package. In the integrated terminal, run `mise use -g node@24` to install a tool for this app. You can also tell the coding agent in its instructions to install missing tools with `mise use -g <tool>`. Tools stay in this app's own data folder and run inside the sandbox. To switch mise off, run `flatpak override --user --env=FLATPARK_MISE=off com.google.AntigravityIDE` and restart the app; to switch it back on, use `FLATPARK_MISE=on`. See https://flatpark.org/docs/users/mise/ for project setup and more.
-
-To use optional toolchains inside the sandbox, install compatible Freedesktop SDK extensions for branch 26.08 in the same Flatpak installation as this app. For example, run `flatpak run --env=FLATPAK_ENABLE_SDK_EXT=vala com.google.AntigravityIDE` after installing the Vala extension. Use a comma-separated list or `*` for all compatible installed extensions. For desktop launches, set the variable with `flatpak override --user --env=FLATPAK_ENABLE_SDK_EXT=vala com.google.AntigravityIDE`.
 
 </details>
 
@@ -1345,14 +1352,9 @@ Beeper brings your chats from WhatsApp, Telegram, Signal, Instagram, Messenger, 
 - End-to-end encrypted chats stay encrypted
 - Also available for macOS, Windows, Android and iOS
 
+A Beeper account is required.
+
 This is a community package of Beeper, maintained independently and not endorsed by Automattic. It repackages the official upstream Linux build unmodified.
-
-A Beeper account is required. Attachments saved without a dialog go to your Downloads folder; any other location is chosen through the file-chooser portal. Your login and encryption keys are kept in the desktop keyring.
-
-One permission is deliberately withheld and can be granted if you want it:
-
-- Webcam, for taking a photo in the app: `flatpak override --user --device=all com.automattic.Beeper`
-- Undo it: `flatpak override --user --reset com.automattic.Beeper`
 
 </details>
 
@@ -1526,21 +1528,9 @@ The desktop app puts ChatGPT in a native window and bundles OpenAI's Codex agent
 - Run Codex sessions in the same app, with its history kept in the sandbox.
 - Sign in with an existing ChatGPT account.
 
-Codex shell commands and managed control of the built-in browser do not work in this package. Codex isolates both with bubblewrap, and Flatpak does not allow the nested namespaces bubblewrap needs, so shell commands fail with `bubblewrap is unavailable` and the browser helper reports `Managed execution requires a usable CODEX_CLI_PATH`. Choosing Full Access in Codex or enabling its legacy Landlock option has been reported not to help. FlatPark issue #2199 tracks both limitations.
+Codex keeps its configuration, credentials and session history in ~/.codex, so the app and a Codex CLI installed on the host share one login.
 
 This is a community package of the ChatGPT desktop app, maintained independently and unaffiliated with OpenAI. It repackages OpenAI's official Linux Debian package unmodified.
-
-Permissions: this package grants network, display, GPU, audio, tray and keyring access, and read-write access to your home folder: Codex works on your projects where they are, and keeps its configuration, credentials and session history in ~/.codex, so the app and a Codex CLI installed on the host share one login. To limit it to one folder:
-
-`flatpak override --user --nofilesystem=home --filesystem=~/.codex:create --filesystem=~/Projects com.openai.ChatGPT`
-
-Undo that with "`flatpak override --user --reset com.openai.ChatGPT`". Commands the agent runs otherwise execute inside the sandbox, against the runtime's tools rather than your host toolchain. OpenAI's Linux preview does not include Computer Use.
-
-git comes from the Freedesktop SDK inside the sandbox, not from your system. It reads your ~/.gitconfig and ~/.config/git read-only and uses your SSH agent, so commits carry your identity and SSH remotes work; hooks and aliases run inside the sandbox. A credential helper that lives on your system (such as gh or libsecret) is not available, so HTTPS remotes that need it will ask for credentials or fail.
-
-mise comes with the package. From the host, run `flatpak run --command=mise com.openai.ChatGPT use -g node@24` to install a tool for this app. You can also tell the coding agent in its instructions to install missing tools with `mise use -g <tool>`. Tools stay in this app's own data folder and run inside the sandbox. To switch mise off, run `flatpak override --user --env=FLATPARK_MISE=off com.openai.ChatGPT` and restart the app; to switch it back on, use `FLATPARK_MISE=on`. See https://flatpark.org/docs/users/mise/ for project setup and more.
-
-To use optional toolchains inside the sandbox, install compatible Freedesktop SDK extensions for branch 26.08 in the same Flatpak installation as this app. For example, run `flatpak run --env=FLATPAK_ENABLE_SDK_EXT=vala com.openai.ChatGPT` after installing the Vala extension. Use a comma-separated list or `*` for all compatible installed extensions. For desktop launches, set the variable with `flatpak override --user --env=FLATPAK_ENABLE_SDK_EXT=vala com.openai.ChatGPT`.
 
 </details>
 
@@ -1662,15 +1652,9 @@ The Flatpak can run host commands as your user. The converter runs inside a Podm
 
 DaVinci Resolve combines editing, visual effects, colour correction and audio post-production in one application, with Fairlight audio and the Fusion node-based compositor built in. This is the free edition; DaVinci Resolve Studio is a separate package.
 
-This is not an official Blackmagic Design package, and Blackmagic Design does not support it. The app in this package is resolve-flatpak, an open-source installer and launcher written by night199uk to make DaVinci Resolve easy to install and use on Linux. Problems with installing or starting DaVinci Resolve through it go to resolve-flatpak's issue tracker, not to Blackmagic.
+Settings and the installed Resolve live inside the app's own folder.
 
-On first launch the installer downloads Blackmagic's official Linux installer, unpacks it into the app's own private folder, and starts it; later launches check for a newer release and update in place. Blackmagic's build is unpacked unmodified — nothing about Resolve itself is patched or rebuilt. As Resolve is a large download, the first launch takes a while.
-
-Permissions: this package grants read-write access to Documents, Downloads, Music, Pictures, Videos, Public and the Desktop, external drives under /media, /run/media and /mnt, and network shares mounted through GVfs, because a project references media by path and reopening it needs those paths reachable. Network access downloads and installs Resolve and backs its online licence and update checks. GPU access, with the RUSTICL OpenCL fallback, is used for rendering. Settings and the installed Resolve live inside the app's own folder.
-
-One optional capability is not granted by default; enable it with "flatpak override":
-
-- Blackmagic USB control panels and licence keys: `flatpak override --user --device=usb com.blackmagic.Resolve`
+This is a community package, not an official Blackmagic Design one, and Blackmagic Design does not support it. It ships resolve-flatpak, an open-source installer and launcher written by night199uk, which on first launch downloads Blackmagic's official Linux installer, unpacks it unmodified into the app's own private folder (nothing about Resolve itself is patched or rebuilt) and keeps it up to date; as Resolve is a large download, the first launch takes a while. Problems with installing or starting DaVinci Resolve through it go to resolve-flatpak's issue tracker, not to Blackmagic.
 
 </details>
 
@@ -1681,15 +1665,9 @@ One optional capability is not granted by default; enable it with "flatpak overr
 
 DaVinci Resolve Studio is the paid edition: it adds GPU-accelerated H.264/H.265 decode, more Neural Engine and Resolve FX features, stereoscopic 3D, and support for multiple GPUs. It needs your own licence (an activation key or a USB dongle); activating it is left entirely to you and Blackmagic.
 
-This is not an official Blackmagic Design package, and Blackmagic Design does not support it. The app in this package is resolve-flatpak, an open-source installer and launcher written by night199uk to make DaVinci Resolve Studio easy to install and use on Linux. Problems with installing or starting DaVinci Resolve Studio through it go to resolve-flatpak's issue tracker, not to Blackmagic.
+Settings and the installed Resolve live inside the app's own folder.
 
-On first launch the installer downloads Blackmagic's official Linux installer, unpacks it into the app's own private folder, and starts it; later launches check for a newer release and update in place. Blackmagic's build is unpacked unmodified — nothing about Resolve itself is patched or rebuilt. As Resolve is a large download, the first launch takes a while.
-
-Permissions: this package grants read-write access to Documents, Downloads, Music, Pictures, Videos, Public and the Desktop, external drives under /media, /run/media and /mnt, and network shares mounted through GVfs, because a project references media by path and reopening it needs those paths reachable. Network access downloads and installs Resolve and backs its online licence and update checks. GPU access, with the RUSTICL OpenCL fallback, is used for rendering. Settings and the installed Resolve live inside the app's own folder.
-
-One optional capability is not granted by default; enable it with "flatpak override":
-
-- Blackmagic USB control panels and licence dongles: `flatpak override --user --device=usb com.blackmagic.ResolveStudio`
+This is a community package, not an official Blackmagic Design one, and Blackmagic Design does not support it. It ships resolve-flatpak, an open-source installer and launcher written by night199uk, which on first launch downloads Blackmagic's official Linux installer, unpacks it unmodified into the app's own private folder (nothing about Resolve itself is patched or rebuilt) and keeps it up to date; as Resolve is a large download, the first launch takes a while. Problems with installing or starting DaVinci Resolve Studio through it go to resolve-flatpak's issue tracker, not to Blackmagic.
 
 </details>
 
@@ -2150,18 +2128,9 @@ HeidiSQL is a desktop client for everyday database work, in development since 20
 - Copy tables and whole databases between servers, and compare their structures
 - Connect over TCP/IP, a named socket, or an SSH tunnel
 
-This is a community package of HeidiSQL, maintained independently. It repackages the official upstream build unmodified.
+The Linux build is upstream's Lazarus/FreePascal port. Support for Microsoft SQL Server on Linux goes through FreeTDS and upstream describes it as still maturing.
 
-The Linux build is upstream's Lazarus/FreePascal port, packaged here from the official qt6 release. Support for Microsoft SQL Server on Linux goes through FreeTDS and upstream describes it as still maturing.
-
-Sessions and settings are stored in this application's own configuration directory, and databases are reached over the network. Files you open or export — SQLite databases, .sql scripts, CSV exports — are picked through the file-chooser dialog.
-
-A few capabilities are not granted by default; enable the ones you need with "flatpak override":
-
-- Keep a local SQLite database or .sql script reachable across restarts, without picking it in the dialog each time: `flatpak override --user --filesystem=/path/to/dir com.heidisql.HeidiSQL`
-- Reuse your existing host SSH keys for the SSH-tunnel feature: `flatpak override --user --filesystem=~/.ssh:ro com.heidisql.HeidiSQL`
-
-New upstream releases are picked up by FlatPark and delivered through "flatpak update".
+This is a community package of HeidiSQL, maintained independently. It repackages the official upstream qt6 build unmodified and follows new upstream releases, which arrive through `flatpak update`.
 
 </details>
 
@@ -2178,15 +2147,9 @@ Hydra Launcher is a gaming platform for managing your game library in one place,
 - Hydra Classics: point it at your ROM folders and play through supported emulators
 - Run Windows games through Proton and UMU
 
-This is a community package of Hydra Launcher: it repackages the official upstream Debian build unmodified, fetched from upstream's releases at install time.
+The Proton builds and the Steam Linux Runtime that UMU downloads are kept in the app's own data folder.
 
-Games run inside this package's sandbox. Hydra downloads and installs to your Downloads folder by default; other locations need a grant. Starting emulators that are themselves installed as Flatpaks does not work from the sandbox. The Proton builds and the Steam Linux Runtime that UMU downloads are kept in the app's own data folder. Updates come through Flatpak.
-
-A few optional capabilities are not granted by default; enable the ones you need with "flatpak override":
-
-- A game folder outside Downloads: `flatpak override --user --filesystem=/path/to/games gg.hydralauncher.Hydra`
-- Use the Proton versions installed by Steam: `flatpak override --user --filesystem=~/.steam:ro --filesystem=~/.local/share/Steam:ro gg.hydralauncher.Hydra`
-- Undo all of these: `flatpak override --user --reset gg.hydralauncher.Hydra`
+This is a community package of Hydra Launcher: it repackages the official upstream Debian build unmodified, fetched from upstream's releases at install time, and updates come through Flatpak.
 
 </details>
 
@@ -2591,14 +2554,9 @@ Ladybird is a brand-new web browser with its own engine, built from scratch: HTM
 
 Ladybird is in alpha: some sites don't work yet, the browser can crash, and it makes no security promises yet.
 
-This is a community package. It repackages, unmodified, the official Ubuntu 24.04 package from Ladybird's apt repository, downloaded from Ladybird at install time and updated from their releases. Ladybird also publishes its own Flatpak under the same app id at flatpak.ladybird.org; install it from one remote only. Please report problems with this package to FlatPark first.
+The browser profile is kept in its private Flatpak data directory.
 
-The browser profile is kept in its private Flatpak data directory. Downloads are saved to your Downloads folder; other files are opened and saved through the desktop file chooser.
-
-An optional capability is not granted by default; enable it with "flatpak override" if you need it:
-
-- Gamepads in web pages: `flatpak override --user --device=input org.ladybird.Ladybird`
-- Undo it: `flatpak override --user --reset org.ladybird.Ladybird`
+This is a community package of Ladybird. It repackages, unmodified, the official Ubuntu 24.04 package from Ladybird's apt repository, downloaded from Ladybird at install time and updated from their releases; Ladybird also publishes its own Flatpak under the same app id at flatpak.ladybird.org, so install it from one remote only.
 
 </details>
 
@@ -2790,12 +2748,6 @@ Metrolist is a YouTube Music client with a Material Design interface, built with
 - Media controls (MPRIS) and a tray icon.
 
 This is a community package of Metrolist, maintained independently and unaffiliated with the Metrolist project. It repackages the official upstream Linux AppImage unmodified.
-
-Permissions: this package grants display (X11), GPU, audio (PulseAudio, and direct PipeWire access for the native audio output, which also lets the app see cameras and other apps' video streams), network access, the desktop keyring, and your Downloads and Music folders. Settings, the sign-in session and caches stay inside the sandbox under `~/.var/app/com.metrolist.desktop`.
-
-Optional:
-
-- Interface too small or too large on a HiDPI screen (Metrolist detects the scale with desktop tools such as `hyprctl` or `gsettings`, which can't see your desktop's settings from inside the sandbox): set the scale yourself, for example `flatpak override --user --env=METROLIST_FORCE_SCALE=2 com.metrolist.desktop`. Undo it with `flatpak override --user --unset-env=METROLIST_FORCE_SCALE com.metrolist.desktop`.
 
 </details>
 
@@ -3038,7 +2990,7 @@ Undo optional overrides: `flatpak override --user --reset com.gizmolabs.openwhis
 
 [FlatPark app page](https://flatpark.org/apps/org.flatpark.Parkland/)
 
-Parkland is Flatseal, Warehouse and FlatPark's own features in one window, for every installed Flatpak app from any remote (Flathub, FlatPark, others, local bundles). This package ships the official release build of flatpark/parkland unmodified.
+Parkland is Flatseal, Warehouse and FlatPark's own features in one window, for every installed Flatpak app from any remote (Flathub, FlatPark, others, local bundles).
 
 - Permissions, like Flatseal: shares, sockets, devices, features, files, persistent folders, environment, session and system bus names, USB devices, and portal permissions (background, notifications, microphone, speakers, camera, location). Changes are written to your user override exactly as flatpak override writes them, so with it you no longer need Flatseal.
 - Where each permission comes from: the manifest, an administrator's system override, or your own, added or revoked; what differs from the manifest; one click back to the defaults. Global overrides, for every app, have a page of their own.
@@ -3047,7 +2999,7 @@ Parkland is Flatseal, Warehouse and FlatPark's own features in one window, for e
 
 Open it on an app's page from a terminal or a link with `flatpak run org.flatpark.Parkland --app <app-id>`.
 
-Permissions: it reads the installed apps and runtimes (read-only), reads and writes your user overrides, reads system overrides, reads and writes portal permissions in the permission store, reads app data in ~/.var/app to measure it, and asks the file manager to show an app's data directory; the same reach as Flatseal. Writing overrides can give any app, this one included, any permission. Out of the box it does not get org.freedesktop.Flatpak and runs no command on the host; uninstalling needs the management profile, which you turn on in the app and which adds that permission to Parkland's own override.
+This package ships the official release build of flatpark/parkland unmodified.
 
 </details>
 
@@ -3094,8 +3046,6 @@ Your Documents and Downloads folders are available, and results are saved next t
 
 Pear Desktop is an independent, unofficial desktop client for the YouTube Music web app, extended with a plugin system. It is not affiliated with, authorized by or endorsed by Google LLC or YouTube, and it requires your own YouTube Music account.
 
-This is a community package of Pear Desktop, maintained independently. It repackages the official upstream build unmodified.
-
 Plugins that ship with it include:
 
 - An equalizer, audio compressor, crossfade, playback speed and precise volume control.
@@ -3105,11 +3055,9 @@ Plugins that ship with it include:
 - A local API server, global shortcuts and desktop media controls.
 - A downloader that saves audio to your Music directory.
 
-The package can play audio, show notifications and expose media controls over MPRIS, so keyboard media keys and the desktop's now-playing applet work. Its only filesystem grant is your Music directory, which is where the downloader plugin writes; everything else is reached through the file chooser portal, and the application's own settings and plugin data stay in its private per-app directory.
+Upstream renamed the project to Pear Desktop; release 3.12.0 still carries the previous name in its own files, which is why the window class the application sets still uses it.
 
-To let it write somewhere else, grant only that location: `flatpak override --user --filesystem=/path/to/music io.github.pear_devs.pear_desktop`. The Discord rich presence plugin needs Discord's local socket: `flatpak override --user --filesystem=xdg-run/discord-ipc-0 io.github.pear_devs.pear_desktop`. Remove custom grants with `flatpak override --user --reset io.github.pear_devs.pear_desktop`.
-
-Upstream renamed the project to Pear Desktop; release 3.12.0 still carries the previous name in its own files, which is why the window class the application sets still uses it. Updates come through Flatpak, so on first run the package turns off the application's own update check; it can be switched back on from the Options menu.
+This is a community package of Pear Desktop, maintained independently. It repackages the official upstream build unmodified; on first run it switches off the application's own update check, since updates come through Flatpak, and you can switch it back on from the Options menu.
 
 </details>
 
@@ -3423,7 +3371,7 @@ Use sd-cli through `flatpak run --command=sd-cli io.github.leejet.StableDiffusio
 
 [FlatPark app page](https://flatpark.org/apps/com.stirlingpdf.StirlingPDF/)
 
-Stirling PDF is a PDF workbench that runs entirely on your own machine. The desktop build pairs a native window with the Stirling PDF engine, which upstream bundles into the same package as a Java runtime and starts on a local port when the app launches; your documents are processed there and are not uploaded anywhere. Ghostscript, qpdf and Tesseract are packaged alongside it for the tools that call out to them.
+Stirling PDF is a PDF workbench that runs entirely on your own machine. The desktop build pairs a native window with the Stirling PDF engine, which upstream bundles into the same package as a Java runtime and starts on a local port when the app launches; your documents are processed there and are not uploaded anywhere. Ghostscript, qpdf and Tesseract are packaged alongside it for the tools that call out to them, so repair, the scanner effect, invert, the vector conversions, OCR, Auto Rotate and the stronger compression levels work.
 
 - Organize documents: merge, split by pages, size, chapters or sections, rotate, rearrange, scale, crop, overlay and lay out booklets
 - Read and edit: page viewer, multi-tool page editor, an alpha text editor, and side-by-side comparison of two documents
@@ -3434,22 +3382,11 @@ Stirling PDF is a PDF workbench that runs entirely on your own machine. The desk
 - Metadata and structure: edit document metadata and the table of contents, and get a full report on any file
 - Make scanned documents searchable with OCR, and turn sideways or upside-down scanned pages the right way up
 
-This is a community package of Stirling PDF, maintained independently. It repackages the official upstream Linux desktop build unmodified.
-
-The package is sandboxed: it has no network access and no access to any directory outside its own. PDFs are opened and saved through the file-chooser portal, so the app only ever sees the files you hand it, and its settings, logs and working files live under ~/.var/app/com.stirlingpdf.StirlingPDF. Because the sandbox has its own network namespace, the local engine's HTTP API is reachable only from inside the app and not from the rest of the machine.
-
-Two things behave differently inside this package, and it is worth knowing before you install:
-
-- Some of Stirling PDF's tools are handed to command-line programs that it looks for on the system. This package carries three of them - Ghostscript, qpdf and Tesseract - so repair, the scanner effect, invert, the conversions to and from vector formats and OCR all work, Auto Rotate can read the orientation of scanned pages, and compression gains its Ghostscript pass at the higher optimisation levels. OCR comes with English only. The ones that are not in the sandbox are LibreOffice, WeasyPrint, Calibre, pdftohtml and unrar, so the tools that need them stay in the tool list but greyed out and cannot be selected: extracting scanned images, the conversions to and from Office documents, converting to HTML, Markdown, RTF, XML, PDF/A, PDF/UA, EPUB or CBR, building a PDF from a URL, an HTML page or an .eml message, the accessibility report and automatic form detection. Everything else, compression and cropping included, runs in the engine itself.
-- The in-app updater cannot replace a packaged build, so new upstream releases arrive as Flatpak updates instead.
-
-One optional capability is not granted by default; enable it with "flatpak override" if you need it:
-
-- Sign in to a Stirling PDF account, or point the app at a Stirling PDF server you host yourself instead of the bundled local engine: `flatpak override --user --share=network --talk-name=org.freedesktop.secrets com.stirlingpdf.StirlingPDF` (the second grant lets it store the login token in your keyring)
+Its settings, logs and working files live under ~/.var/app/com.stirlingpdf.StirlingPDF.
 
 Stirling PDF is open source under the MIT licence, except for the desktop-specific parts of the app, which upstream licenses separately: free for trial, evaluation and minimal use, with production and business use requiring a Stirling PDF subscription. See the licence linked above before deploying it at work.
 
-If the window stays blank or black on your GPU, turn off WebKit's GPU renderer: `flatpak override --user --env=WEBKIT_DISABLE_DMABUF_RENDERER=1 com.stirlingpdf.StirlingPDF`. To go back: `flatpak override --user --reset com.stirlingpdf.StirlingPDF`.
+This is a community package of Stirling PDF, maintained independently. It repackages the official upstream Linux desktop build unmodified.
 
 </details>
 
@@ -3466,10 +3403,6 @@ Stoat (formerly Revolt) is an open source, user-first chat platform. Join commun
 - Works with stoat.chat or a self-hosted instance.
 
 This is a community package of Stoat, maintained independently. It repackages the official upstream build unmodified and uses the same app id as upstream's own Flatpak build.
-
-Permissions follow upstream's own Flatpak build: network, audio, the camera and other devices for calls, read-only access to Pictures and Videos for attachments, and Downloads for saving files. Other files can still be attached through the file chooser. Screen sharing goes through your desktop's screen-sharing dialog.
-
-Not granted by default: sharing an application's audio along with its window needs direct access to PipeWire, which also lets the app open any camera and any other app's video stream, including other apps' screen shares. Enable it with `flatpak override --user --filesystem=xdg-run/pipewire-0 chat.stoat.StoatDesktop`, and undo it with `flatpak override --user --reset chat.stoat.StoatDesktop`.
 
 </details>
 
