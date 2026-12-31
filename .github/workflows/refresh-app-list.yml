@@ -1,0 +1,91 @@
+name: Refresh FlatPark app list
+
+on:
+  schedule:
+    # Check every day, refresh only after three days (including month boundaries).
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: flatpark-app-list-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+          token: ${{ secrets.FLATPARK_REFRESH_TOKEN || github.token }}
+
+      - name: Check refresh date
+        id: due
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          python - <<'PY'
+          from datetime import date, datetime, timezone
+          import os, re
+          from pathlib import Path
+          text = Path("flatpark-app-list.md").read_text()
+          match = re.search(r"^Registry and stars refreshed: (\d{4}-\d{2}-\d{2})", text, re.M)
+          today = datetime.now(timezone.utc).date()
+          due = (os.environ["EVENT"] == "workflow_dispatch" or not match
+                 or (today - date.fromisoformat(match[1])).days >= 3)
+          with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+              print(f"due={str(due).lower()}", file=out)
+          PY
+
+      - uses: actions/setup-python@v7
+        if: steps.due.outputs.due == 'true'
+        with:
+          python-version: '3.12'
+
+      - name: Regenerate app list
+        if: steps.due.outputs.due == 'true'
+        run: |
+          python -m pip install 'PyYAML==6.0.2'
+          python refresh-app-list.py
+          git diff --check
+          # Refuse to commit or publish any change outside the generated list.
+          test -z "$(git status --porcelain --untracked-files=all -- . ':!flatpark-app-list.md')"
+          git diff --exit-code -- flatpark.filter flatpark-open-source.filter
+
+      - name: Open and merge documentation-only pull request
+        if: steps.due.outputs.due == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.FLATPARK_REFRESH_TOKEN || github.token }}
+        run: |
+          set -eu
+          if git diff --quiet -- flatpark-app-list.md; then
+            echo "App list unchanged"
+            exit 0
+          fi
+          # Do not create another update while one is already awaiting merge.
+          if [ -n "$(gh pr list --base main --state open --json headRefName --jq '.[] | select(.headRefName | startswith("automation/flatpark-app-list-")) | .headRefName')" ]; then
+            echo "A documentation refresh PR is already open"
+            exit 0
+          fi
+          branch="automation/flatpark-app-list-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git add -- flatpark-app-list.md
+          test "$(git diff --cached --name-only)" = "flatpark-app-list.md"
+          git commit -m "docs: refresh FlatPark app list"
+          git push origin "$branch"
+          pr=$(gh pr create --base main --head "$branch" \
+            --title "docs: refresh FlatPark app list" \
+            --body "Automated refresh from the official FlatPark registry and stars snapshot. The workflow verified that only flatpark-app-list.md changed; both filter files are unchanged.")
+          # Check the PR's actual diff before merging, not just the working tree.
+          test "$(gh pr diff "$pr" --name-only)" = "flatpark-app-list.md"
+          # Merge directly if allowed, otherwise use GitHub auto-merge to wait
+          # for required checks. Never bypass repository branch protections.
+          gh pr merge "$pr" --match-head-commit "$(git rev-parse HEAD)" --squash --delete-branch || \
+            gh pr merge "$pr" --match-head-commit "$(git rev-parse HEAD)" --auto --squash --delete-branch
