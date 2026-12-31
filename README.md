@@ -1,6 +1,6 @@
 # FlatPark Filter
 
-An unofficial application allowlist for [FlatPark](https://flatpark.org/).
+An unofficial, curated application allowlist for [FlatPark](https://flatpark.org/).
 
 See the [app list](flatpark-app-list.md) for included apps, configuration notes and sandbox permissions. GitHub Actions refreshes the metadata every three days; filter changes are manual.
 
@@ -42,10 +42,6 @@ Examples include CLI tools such as FFmpeg and yt-dlp, Wine apps such as LTspice,
 
 For IDEs and coding agents, FlatPark provides [mise](https://flatpark.org/docs/users/mise/) for installing toolchains inside the sandbox.
 
-## Why isn't this filter part of FlatPark?
-
-The core maintainer is unlikely to adopt these stricter criteria. If you want this to change, [open a proposal](https://github.com/flatpark/flatpark/issues/new?template=3-proposal.yml) and share your views.
-
 ## Criteria
 
 - At least one year of upstream release history.
@@ -55,6 +51,8 @@ The core maintainer is unlikely to adopt these stricter criteria. If you want th
 - Chromium-based browsers are excluded due to concerns about changes to Chromium’s sandbox under Flatpak.
 
 Commercial software is exempt from the contributor count. [Antigravity 2.0](https://flatpark.org/apps/com.google.Antigravity/) is exempt from the one-year requirement. [Cellar](https://flatpark.org/apps/org.flatpark.Cellar/) (Wine prefix management) and [Parkland](https://flatpark.org/apps/org.flatpark.Parkland/) (permissions, packages and mise) are also exceptions because of their integration with FlatPark.
+
+Established apps with at least 5,000 GitHub stars may be exempt from the contributor count only. Current exceptions: [FlClash](https://flatpark.org/apps/com.follow.clash/), [croc](https://flatpark.org/apps/io.github.schollz.Croc/), [QtScrcpy](https://flatpark.org/apps/io.github.barry_ran.QtScrcpy/), [PicGo](https://flatpark.org/apps/com.molunerfinn.picgo/), [Video2X](https://flatpark.org/apps/io.github.k4yt3x.Video2X/), [YoutubeDownloader](https://flatpark.org/apps/me.tyrrrz.YoutubeDownloader/), [electerm](https://flatpark.org/apps/org.electerm.Electerm/), [NoteGen](https://flatpark.org/apps/com.codexu.NoteGen/), [Fluent Reader](https://flatpark.org/apps/me.hyliu.fluentreader/), [Xtreme Download Manager](https://flatpark.org/apps/com.xtremedownloadmanager.XDM/), [Vibe](https://flatpark.org/apps/io.github.thewh1teagle.vibe/), [eSearch](https://flatpark.org/apps/com.esearch.app/), [Sigma File Manager](https://flatpark.org/apps/com.sigmafilemanager.app/), [JHenTai](https://flatpark.org/apps/top.jtmonster.jhentai/), [Pomotroid](https://flatpark.org/apps/com.splode.pomotroid/), [Altair GraphQL Client](https://flatpark.org/apps/com.xkoji.altair/), [Heynote](https://flatpark.org/apps/com.heynote.app/). All other criteria still apply.
 
 The criteria are deliberately strict. Most open-source apps considered for this filter have only one core contributor, so relatively few make the list.
 
