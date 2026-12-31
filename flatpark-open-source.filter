@@ -36,6 +36,7 @@ allow app/com.roldanjr.pomatez
 allow app/com.rotki.app
 allow app/com.stirlingpdf.StirlingPDF
 allow app/com.teymz.wealthfolio
+allow app/com.voquill.desktop
 allow app/com.yaklang.Yakit
 allow app/dev.commandline.waveterm
 allow app/dk.nikse.subtitleedit
@@ -59,6 +60,8 @@ allow app/io.github.google_deepmind.MuJoCo
 allow app/io.github.icsharpcode.ILSpy
 allow app/io.github.leejet.StableDiffusionCpp.CPU
 allow app/io.github.leejet.StableDiffusionCpp.VULKAN
+allow app/io.github.LostRuins.koboldcpp.CUDA
+allow app/io.github.LostRuins.koboldcpp.NoCUDA
 allow app/io.github.mikf.gallery_dl
 allow app/io.github.pear_devs.pear_desktop
 allow app/io.github.pyushkevich.itksnap
@@ -77,6 +80,7 @@ allow app/net.energyplus.EnergyPlus
 allow app/net.sourceforge.jmol.Jmol
 allow app/nz.mega.MEGAsync
 allow app/org.beremiz.Beremiz
+allow app/org.comfy.ComfyDesktop
 allow app/org.ffmpeg.FFmpeg
 allow app/org.flatpark.Cellar
 allow app/org.flatpark.Parkland

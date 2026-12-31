@@ -103,6 +103,8 @@ def permission_risks(args):
     for arg in args:
         if arg == "--talk-name=org.freedesktop.Flatpak":
             labels.add("host commands")
+        elif arg == "--allow=multiarch":
+            labels.add("reduced isolation")
         elif arg.startswith("--filesystem="):
             fs = arg.split("=", 1)[1].split(":", 1)[0]
             if fs in {"home", "host", "host-os", "host-etc", "host-root", "/media",
@@ -122,10 +124,15 @@ def permission_risks(args):
 def risk_info(desc, manifest):
     args = manifest.get("finish-args", []) or []
     default = permission_risks(args)
+    for perm in desc.get("policy", {}).get("dangerous_permissions", []) or []:
+        if isinstance(perm, dict):
+            default.update(permission_risks([perm["permission"]]) or {"FlatPark-declared sensitive permission"})
     optional = set()
     overrides = desc.get("catalog", {}).get("optional_overrides", [])
     for override in overrides:
-        optional.update(permission_risks(override["args"]))
+        optional.update(permission_risks(override.get("args", [])))
+        if override.get("input") == "folders":
+            optional.add("user-selected folder access")
     declarations = []
     for item in desc.get("packaging", []) or []:
         kind = item.get("kind")
@@ -206,9 +213,9 @@ def generate(apps, date, open_ids):
         "",
         "Star counts come from the [FlatPark star snapshot](https://dl.flatpark.org/stats/stars.json), not live GitHub queries. They refer to the repositories selected by FlatPark, which can include a mirror, public support repository or shared upstream project. Variants can have the same count. Unpublished counts are not treated as zero.",
         "",
-        "See the [README](README.md#criteria) for inclusion criteria. This list is generated from the existing filter; refreshing it does not change which apps are allowed.",
+        f"See the [README](README.md#criteria) for inclusion criteria. This list covers the [regular filter](flatpark.filter); the [open source filter](flatpark-open-source.filter) allows {len(open_ids)} of these app IDs. Refreshing this list does not change either filter.",
         "",
-        "**⚠ Default access** marks broad or sensitive host access in the shipped package. **⚠ Reduced isolation** marks host-command access or disabled internal sandboxing. **⚠ Optional access** and **⚠ Optional reduced isolation** mark access that requires documented overrides. See [access and isolation details](#access-and-isolation) and the [FlatPark app pages](https://flatpark.org/apps/) for details.",
+        "**⚠ Default access** marks broad or sensitive host access in the shipped package. **⚠ Reduced isolation** marks host-command access or other relaxed sandbox restrictions. **⚠ Optional access** and **⚠ Optional reduced isolation** mark access that requires documented overrides. See [access and isolation details](#access-and-isolation) and the [FlatPark app pages](https://flatpark.org/apps/) for details.",
         "",
         "| Rank | App | GitHub stars | No GitHub stars | Open source on other platforms |",
         "| ---: | --- | ---: | --- | --- |",
@@ -221,7 +228,7 @@ def generate(apps, date, open_ids):
         star = f"[{a['star']['count']:,}](https://github.com/{a['star']['repo']})" if a else ""
         out.append(f"| {i+1 if a else ''} | {link(a, True) if a else ''} | {star} | {link(b, True) if b else ''} | {source} |")
     out += ["", "## Access and isolation", "",
-            "These flags distinguish shipped permissions from optional overrides. A host-command grant can allow commands outside the Flatpak sandbox. The reduced-isolation label follows FlatPark's packaging declarations; ordinary desktop file access is not marked. Permission reasons and packaging explanations below come from the registry.",
+            "These flags distinguish shipped permissions from optional overrides. A host-command grant can allow commands outside the Flatpak sandbox. The reduced-isolation label follows FlatPark's packaging declarations and permissions that relax sandbox isolation; ordinary desktop file access is not marked. Permission reasons and packaging explanations below come from the registry.",
             ""]
     for a in sorted(apps, key=lambda a: a["name"].casefold()):
         if not (a["default"] or a["optional"]):
@@ -234,7 +241,7 @@ def generate(apps, date, open_ids):
         for kind, scope, detail in a["declarations"]:
             out.append(f"- **{scope.capitalize()} reduced isolation ({kind}):** {detail}")
         for perm in a["desc"].get("policy", {}).get("dangerous_permissions", []) or []:
-            if isinstance(perm, dict) and permission_risks([perm["permission"]]):
+            if isinstance(perm, dict):
                 out.append(f"- `{perm['permission']}`: {perm['reason']}")
         out.append("")
     out += ["## FlatPark notes", "",
@@ -248,8 +255,13 @@ def generate(apps, date, open_ids):
             for entry in c.get(field, []):
                 out.append(f"- **{label}:** {entry['en']}")
         for entry in c.get("optional_overrides", []):
-            command = shlex.join(["flatpak", "override", "--user", *entry["args"], a["id"]])
+            args = list(entry.get("args", []))
+            if entry.get("input") == "folders":
+                args.append("--filesystem=/path/to/folder")
+            command = shlex.join(["flatpak", "override", "--user", *args, a["id"]])
             out += [f"- **Optional overrides:** {entry['detail']['en']}", f"  - `{command}`"]
+            if entry.get("input") == "folders":
+                out.append("  - Replace `/path/to/folder` with your chosen folder; repeat the flag for additional folders.")
         for issue in c.get("known_bugs", []):
             out.append(f"- **Known bug:** [FlatPark #{issue}](https://github.com/flatpark/flatpark/issues/{issue})")
         out.append("")

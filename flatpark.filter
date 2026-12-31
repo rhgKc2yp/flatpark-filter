@@ -10,6 +10,7 @@ allow app/app.yaak.Yaak
 allow app/bot.cline.app
 allow app/chat.stoat.StoatDesktop
 allow app/club.geekfun.dockit
+allow app/cn.com._10jqka.Hevo
 allow app/cn.com.tdx
 allow app/cn.wps.linux
 allow app/co.anysphere.cursor
@@ -34,6 +35,8 @@ allow app/com.genymobile.scrcpy
 allow app/com.getupnote.UpNote
 allow app/com.gizmolabs.openwhispr
 allow app/com.google.AndroidPlatformTools
+allow app/com.google.Antigravity
+allow app/com.google.AntigravityIDE
 allow app/com.heidisql.HeidiSQL
 allow app/com.insynchq.Insync
 allow app/com.interactivebrokers.ibkrdesktop
@@ -51,6 +54,7 @@ allow app/com.openai.ChatGPT
 allow app/com.pais.handy
 allow app/com.projectlibre.ProjectLibre
 allow app/com.psyche.kelivo
+allow app/com.qoder.ide
 allow app/com.qorvo.QSPICE
 allow app/com.roldanjr.pomatez
 allow app/com.rotki.app
@@ -60,6 +64,7 @@ allow app/com.stirlingpdf.StirlingPDF
 allow app/com.tencent.WeCom
 allow app/com.teymz.wealthfolio
 allow app/com.useanything.AnythingLLMDesktop
+allow app/com.voquill.desktop
 allow app/com.yaklang.Yakit
 allow app/dev.commandline.waveterm
 allow app/dev.kiro.Kiro
@@ -84,6 +89,8 @@ allow app/io.github.google_deepmind.MuJoCo
 allow app/io.github.icsharpcode.ILSpy
 allow app/io.github.leejet.StableDiffusionCpp.CPU
 allow app/io.github.leejet.StableDiffusionCpp.VULKAN
+allow app/io.github.LostRuins.koboldcpp.CUDA
+allow app/io.github.LostRuins.koboldcpp.NoCUDA
 allow app/io.github.mikf.gallery_dl
 allow app/io.github.pear_devs.pear_desktop
 allow app/io.github.pyushkevich.itksnap
@@ -103,6 +110,7 @@ allow app/net.sourceforge.jmol.Jmol
 allow app/ninja.binary.BinaryNinjaFree
 allow app/nz.mega.MEGAsync
 allow app/org.beremiz.Beremiz
+allow app/org.comfy.ComfyDesktop
 allow app/org.ffmpeg.FFmpeg
 allow app/org.flatpark.Cellar
 allow app/org.flatpark.Parkland

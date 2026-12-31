@@ -2,7 +2,7 @@
 
 An unofficial application allowlist for [FlatPark](https://flatpark.org/).
 
-See the [app list](flatpark-app-list.md) for included apps, configuration notes and sandbox permissions.
+See the [app list](flatpark-app-list.md) for included apps, configuration notes and sandbox permissions. GitHub Actions refreshes the metadata every three days; filter changes are manual.
 
 ## Setup
 
@@ -54,7 +54,7 @@ The core maintainer is unlikely to adopt these stricter criteria. If you want th
 - Apps already on Flathub are excluded, even under a different app ID. Exceptions may be made for distinct editions, release channels or frontends, and EOL Flathub packages.
 - Chromium-based browsers are excluded due to concerns about changes to Chromium’s sandbox under Flatpak.
 
-Commercial software is exempt from the contributor count. [Cellar](https://flatpark.org/apps/org.flatpark.Cellar/) (Wine prefix management) and [Parkland](https://flatpark.org/apps/org.flatpark.Parkland/) (permissions, packages and mise) are also exceptions because of their integration with FlatPark.
+Commercial software is exempt from the contributor count. [Antigravity 2.0](https://flatpark.org/apps/com.google.Antigravity/) is exempt from the one-year requirement. [Cellar](https://flatpark.org/apps/org.flatpark.Cellar/) (Wine prefix management) and [Parkland](https://flatpark.org/apps/org.flatpark.Parkland/) (permissions, packages and mise) are also exceptions because of their integration with FlatPark.
 
 The criteria are deliberately strict. Most open-source apps considered for this filter have only one core contributor, so relatively few make the list.
 
